@@ -1,18 +1,19 @@
 {
-  "name": "iniparse",
-  "version": "1.0.0",
-  "title": "مكتبة iniparse للغة APL",
-  "description": "تحليل ملفات INI. كلمات عربية للغة APL تلف حزمة iniparse.",
-  "entry": "iniparse_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "iniparse"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "iniparse"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-iniparse"
+ "name": "iniparse",
+ "version": "1.0.0",
+ "title": "مكتبة iniparse للغة APL",
+ "description": "تحليل ملفات INI. كلمات عربية للغة APL تلف حزمة iniparse.",
+ "entry": "iniparse_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "iniparse"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "iniparse"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-iniparse",
+ "package": "iniparse"
 }
