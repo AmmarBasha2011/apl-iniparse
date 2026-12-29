@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة iniparse للغة APL
 
 تحليل ملفات INI. كلمات عربية للغة APL تلف حزمة Python الحقيقية `iniparse`.
